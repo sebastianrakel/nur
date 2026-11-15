@@ -28,7 +28,7 @@ buildPythonPackage {
     owner = "vlachoudis";
     repo = "bCNC";
     rev = "master";
-    sha256 = "sha256-nC1Ii8ZjzwNV5E6ARpu7U9N07o8AbLmweOlgSLC0CSM=";
+    sha256 = "sha256-CL0+5+8wjjUVCxDDlsafAnHR5LwQocfCEBBPiT27jZQ=";
   };
 
   pyproject = true;
