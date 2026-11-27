@@ -1,0 +1,714 @@
+{
+  base64 = {
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "0yx9yn47a8lkfcjmigk79fykxvr80r4m1i35q82sxzynpbm7lcr7";
+      type = "gem";
+    };
+    version = "0.3.0";
+  };
+  benchmark = {
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "0v1337j39w1z7x9zs4q7ag0nfv4vs4xlsjx2la0wpv8s6hig2pa6";
+      type = "gem";
+    };
+    version = "0.5.0";
+  };
+  concurrent-ruby = {
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "1qfi2ns3zwkgq616fc127xiqhan7g7m7gqpwriwcr34nds1vxwdj";
+      type = "gem";
+    };
+    version = "1.3.8";
+  };
+  date = {
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "105m4y6iwannk0vmn43px6rh8mlczp1bispq6hsxksr49rf99b0q";
+      type = "gem";
+    };
+    version = "3.6.0";
+  };
+  debug = {
+    dependencies = ["irb" "reline"];
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "1djjx5332d1hdh9s782dyr0f9d4fr9rllzdcz2k0f8lz2730l2rf";
+      type = "gem";
+    };
+    version = "1.11.1";
+  };
+  deep_merge = {
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "0fjn4civid68a3zxnbgyjj6krs3l30dy8b4djpg6fpzrsyix7kl3";
+      type = "gem";
+    };
+    version = "1.2.2";
+  };
+  erb = {
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "14pfj6zn0p1hxj6s6s0r7d424wap8zl9zxf89nj79y8fbg16vjn5";
+      type = "gem";
+    };
+    version = "6.0.7";
+  };
+  fast_gettext = {
+    dependencies = ["prime" "racc"];
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "0rr08gygr0l5pb1lzp6v6iva6aqlg45p10mbcnr9ssa0avk94v4g";
+      type = "gem";
+    };
+    version = "4.3.0";
+  };
+  fiddle = {
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "1vifygrkw22gcd4wzh8gc4pv6h1zpk6kll6mmprrf5174wvfxa3z";
+      type = "gem";
+    };
+    version = "1.1.8";
+  };
+  forwardable = {
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "0f78rjpnhm4lgp1qzadnr6kr02b6afh1lvy7w607k4qjk3641kgi";
+      type = "gem";
+    };
+    version = "1.4.0";
+  };
+  getoptlong = {
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "198vy9dxyzibqdbw9jg8p2ljj9iknkyiqlyl229vz55rjxrz08zx";
+      type = "gem";
+    };
+    version = "0.2.1";
+  };
+  hiera-eyaml = {
+    dependencies = ["base64" "highline" "optimist"];
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "1rlkrfbvav170xzbkiab7j4zmq5jbn6gsznca696a47km2dgqqxl";
+      type = "gem";
+    };
+    version = "5.0.1";
+  };
+  highline = {
+    dependencies = ["reline"];
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "0jmvyhjp2v3iq47la7w6psrxbprnbnmzz0hxxski3vzn356x7jv7";
+      type = "gem";
+    };
+    version = "3.1.2";
+  };
+  hocon = {
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "106dmzsl1bxkqw5xaif012nwwfr3k9wff32cqc77ibjngknj6477";
+      type = "gem";
+    };
+    version = "1.4.0";
+  };
+  io-console = {
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "1m8lcj26n7qchw21iaafk96mzsqj8b6kjnr455k430269jzrppc3";
+      type = "gem";
+    };
+    version = "0.9.5";
+  };
+  irb = {
+    dependencies = ["pp" "prism" "rdoc" "reline"];
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "09qxdzs9q1780jmnp40nbzs42p2fl939z476l83gxjfnpnn5dvjm";
+      type = "gem";
+    };
+    version = "1.19.0";
+  };
+  locale = {
+    dependencies = ["fiddle"];
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "1x1fnf4knvyzb9br6ja7b1nvy0860nax0i8rx4ljrnvbmbl06s0w";
+      type = "gem";
+    };
+    version = "2.1.5";
+  };
+  logger = {
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "00q2zznygpbls8asz5knjvvj2brr3ghmqxgr83xnrdj4rk3xwvhr";
+      type = "gem";
+    };
+    version = "1.7.0";
+  };
+  molinillo = {
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "0p846facmh1j5xmbrpgzadflspvk7bzs3sykrh5s7qi4cdqz5gzg";
+      type = "gem";
+    };
+    version = "0.8.0";
+  };
+  openfact = {
+    dependencies = ["base64" "benchmark" "hocon" "logger" "ostruct" "thor" "tsort"];
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "1iyl4fhnfz5z0afxxbp9kdh4gsc6wv6f038lnf1k670h4ipz602k";
+      type = "gem";
+    };
+    version = "6.2.3";
+  };
+  openvox = {
+    dependencies = ["base64" "benchmark" "concurrent-ruby" "deep_merge" "fast_gettext" "fiddle" "getoptlong" "locale" "openfact" "ostruct" "puppet-resource_api" "racc" "scanf" "semantic_puppet"];
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "17yvj9zb87irhskv91a9707iz8pl6j2bv3h8kj07scr1y5brdj5i";
+      type = "gem";
+    };
+    version = "9.5.0";
+  };
+  openvox-editor-services = {
+    dependencies = ["hiera-eyaml" "molinillo" "openfact" "openvox-strings" "puppetfile-resolver" "voxpupuli-puppet-lint-plugins" "yard"];
+    groups = ["default"];
+    platforms = [];
+    source = {
+      fetchSubmodules = false;
+      rev = "93b5a730e8a2931bf3508535d232fdcb563920cd";
+      sha256 = "1x326r1v0sm3kjvwxxq2sxqkggqxf3h294hs31jxw9c3dj3ld2xj";
+      type = "git";
+      url = "https://github.com/sebastianrakel/openvox-editor-services.git";
+    };
+    version = "4.0.1";
+  };
+  openvox-strings = {
+    dependencies = ["irb" "rgen" "yard"];
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "0dh1z3nczm3rsmj9sphgadz9ccds3a4r89lvmpfs9xjrwh49f0v7";
+      type = "gem";
+    };
+    version = "7.2.0";
+  };
+  optimist = {
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "0kp3f8g7g7cbw5vfkmpdv71pphhpcxk3lpc892mj9apkd7ys1y4c";
+      type = "gem";
+    };
+    version = "3.2.1";
+  };
+  ostruct = {
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "04nrir9wdpc4izqwqbysxyly8y7hsfr4fsv69rw91lfi9d5fv8lm";
+      type = "gem";
+    };
+    version = "0.6.3";
+  };
+  pp = {
+    dependencies = ["prettyprint"];
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "0w5mha75hs8gdj75g8vl0sxpyp8rzvwq8a4jcmi4ah8cf370zjyz";
+      type = "gem";
+    };
+    version = "0.6.4";
+  };
+  prettyprint = {
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "1m5pqkp8rdk0bkxxz3bp3vn8pn3bd9a97dkl8wfh1kyplrzdamfm";
+      type = "gem";
+    };
+    version = "0.2.1";
+  };
+  prime = {
+    dependencies = ["forwardable" "singleton"];
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "0pi2g9sd9ssyrpvbybh4skrgzqrv0rrd1q7ylgrsd519gjzmwxad";
+      type = "gem";
+    };
+    version = "0.1.4";
+  };
+  prism = {
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "1wq1fqa52h90hynqcbwf35iydnv4fl03y4pvj0rii4qfx9npq2hw";
+      type = "gem";
+    };
+    version = "2.1.0";
+  };
+  psych = {
+    dependencies = ["date" "stringio"];
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "02ka2nx3k1sqxf2347gfwh82n1kb3ay6wxpfrkw8s8zks2xmn92b";
+      type = "gem";
+    };
+    version = "5.5.0";
+  };
+  puppet-lint = {
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "11j46i4bankyvmknl69pqz15ysrd8l6nwhbl77lslrswx7dlwxqy";
+      type = "gem";
+    };
+    version = "5.1.1";
+  };
+  puppet-lint-absolute_classname-check = {
+    dependencies = ["puppet-lint"];
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "1iqmzdkz4rzjam4i7zjyz2yfnhvi7ffip76nsqxpyfvxq9030cls";
+      type = "gem";
+    };
+    version = "5.0.0";
+  };
+  puppet-lint-anchor-check = {
+    dependencies = ["puppet-lint"];
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "0fci0xlmjgd7h8qs46jr1v481yrvkaqnmc9lw7s52sk1yqggzg3i";
+      type = "gem";
+    };
+    version = "3.0.0";
+  };
+  puppet-lint-exec_idempotency-check = {
+    dependencies = ["puppet-lint"];
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "0sm4p8hfdfaim7czv4jmifyld15m3jbvpmg6z4j3ljj99xcbgwx6";
+      type = "gem";
+    };
+    version = "2.0.0";
+  };
+  puppet-lint-file_ensure-check = {
+    dependencies = ["puppet-lint"];
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "12g4im5vmjha5jiyfmfmh3wzg9yasa87zvijm3f5w5vmi9xa9xwv";
+      type = "gem";
+    };
+    version = "3.0.0";
+  };
+  puppet-lint-leading_zero-check = {
+    dependencies = ["puppet-lint"];
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "066180drqyihw237ccz041b2ac0n74z7w122q120r8g1d0pxvw09";
+      type = "gem";
+    };
+    version = "3.0.0";
+  };
+  puppet-lint-lookup_in_parameter-check = {
+    dependencies = ["puppet-lint"];
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "133q8f3lab6zvxmg0l635cyai702gk09izsrmc8na0j3r06xqbds";
+      type = "gem";
+    };
+    version = "3.0.0";
+  };
+  puppet-lint-manifest_whitespace-check = {
+    dependencies = ["puppet-lint"];
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "0i07fwpvmrvgvm6m6jiv2jcckwxw7s3a2srjkxzh547sxs55i4fd";
+      type = "gem";
+    };
+    version = "2.0.0";
+  };
+  puppet-lint-optional_default-check = {
+    dependencies = ["puppet-lint"];
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "0iww5iwd7pqmgnpzpx5gchfqdqaivngk1s8izpflwk5z496xx35k";
+      type = "gem";
+    };
+    version = "3.0.0";
+  };
+  puppet-lint-package_ensure-check = {
+    dependencies = ["puppet-lint"];
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "1gsf4p2qb5q10kr7fs9j13wc7ga239x5624s0cn9bj2gqbkg6q0j";
+      type = "gem";
+    };
+    version = "0.2.0";
+  };
+  puppet-lint-param-docs = {
+    dependencies = ["puppet-lint"];
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "06jz9kfxbjan1z44da25lsvmz5f1qib0z2k8c8af784kdmmdr2s6";
+      type = "gem";
+    };
+    version = "3.0.0";
+  };
+  puppet-lint-param-types = {
+    dependencies = ["puppet-lint"];
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "0l59ss4rbvazz4ixnq6fi3xdjc4ihpn3cx6yykmxm75vns8552hh";
+      type = "gem";
+    };
+    version = "3.0.0";
+  };
+  puppet-lint-params_empty_string-check = {
+    dependencies = ["puppet-lint"];
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "0q4bgiz2hb9dgdapdk9p52r0ijpjxgs9fnbnm8y5fd76iwa4wwkl";
+      type = "gem";
+    };
+    version = "3.0.0";
+  };
+  puppet-lint-params_not_optional_with_undef-check = {
+    dependencies = ["puppet-lint"];
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "1q5c997hyxygf28aslwjpgy1vz1qk11ii43mcpg763038jpf2zla";
+      type = "gem";
+    };
+    version = "1.0.0";
+  };
+  puppet-lint-resource_reference_syntax = {
+    dependencies = ["puppet-lint"];
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "005pb5hpbx4x8h0ma13c8j9q6p2zp6qvp7nhqgqcirh2vplxrnpn";
+      type = "gem";
+    };
+    version = "3.0.0";
+  };
+  puppet-lint-strict_indent-check = {
+    dependencies = ["puppet-lint"];
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "0fwz7q3r3hkw5a56nn1lnlkvpbsl8j5xd80zagd4wcfqvp0da85v";
+      type = "gem";
+    };
+    version = "5.0.0";
+  };
+  puppet-lint-topscope-variable-check = {
+    dependencies = ["puppet-lint"];
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "1vq904c0isycp0c0nfk37nvc974rfsf01a3yif1pdsrfdfhxrlas";
+      type = "gem";
+    };
+    version = "3.0.0";
+  };
+  puppet-lint-trailing_comma-check = {
+    dependencies = ["puppet-lint"];
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "06n4c45sj9q29gvclcw6g7d9lr0bmxii83j2ckx9ca6ja13cwz2n";
+      type = "gem";
+    };
+    version = "3.0.1";
+  };
+  puppet-lint-unquoted_string-check = {
+    dependencies = ["puppet-lint"];
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "1pm3682rhv2fmbrp0jganiqm89xx08z9f46mwsangnhk3zhd9bwq";
+      type = "gem";
+    };
+    version = "4.1.0";
+  };
+  puppet-lint-variable_contains_upcase = {
+    dependencies = ["puppet-lint"];
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "0naxlvr4vilnhpc7qxbajwvhpaj5f9rxmm6iaanyz9j54i1hb9gc";
+      type = "gem";
+    };
+    version = "3.0.0";
+  };
+  puppet-lint-version_comparison-check = {
+    dependencies = ["puppet-lint"];
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "1391rk7kcn32n1nhz1pbqg4p0x5k7q5x7qi4m5hs6dp6aqdbl5vj";
+      type = "gem";
+    };
+    version = "3.0.0";
+  };
+  puppet-resource_api = {
+    dependencies = ["hocon"];
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "039an8lqvp1wc8z04psdfcq8p6fvjwb1hhl8k9n024887pcvbjjl";
+      type = "gem";
+    };
+    version = "2.1.0";
+  };
+  puppetfile-resolver = {
+    dependencies = ["molinillo" "semantic_puppet"];
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "1kil8sbrl9c34ygrgm35893zygr4j6fjvfhbs4rs0b5n3cjrainm";
+      type = "gem";
+    };
+    version = "0.6.3";
+  };
+  racc = {
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "0byn0c9nkahsl93y9ln5bysq4j31q8xkf2ws42swighxd4lnjzsa";
+      type = "gem";
+    };
+    version = "1.8.1";
+  };
+  rbs = {
+    dependencies = ["logger" "prism" "tsort"];
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "0x067q8cdam4kv5dc09iq2nzca8qm2kdl0dr22gc0ny0vj3bixsi";
+      type = "gem";
+    };
+    version = "4.2.0";
+  };
+  rdoc = {
+    dependencies = ["erb" "prism" "rbs" "tsort"];
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "02pn63i2r5z44hcfhxbaag9rvqsyznsliivnn7f3dzaw1a43gz5y";
+      type = "gem";
+    };
+    version = "8.1.0";
+  };
+  reline = {
+    dependencies = ["io-console"];
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "0gaq2lc463ap1srz7y5kh2p4dxazs7vjrpiby58d9yfvan72s0av";
+      type = "gem";
+    };
+    version = "0.7.0";
+  };
+  rgen = {
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "0wgk4brd1v63ivdh5nnlkynfxk8m7bac9q50ydgq3d50hx4ghy6r";
+      type = "gem";
+    };
+    version = "0.10.2";
+  };
+  scanf = {
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "000vxsci3zq8m1wl7mmppj7sarznrqlm6v2x2hdfmbxcwpvvfgak";
+      type = "gem";
+    };
+    version = "1.0.0";
+  };
+  semantic_puppet = {
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "15ksbizvakfx0zfdgjbh34hqnrnkjj47m4kbnsg58mpqsx45pzqm";
+      type = "gem";
+    };
+    version = "1.1.1";
+  };
+  singleton = {
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "0y2pc7lr979pab5n5lvk3jhsi99fhskl5f2s6004v8sabz51psl3";
+      type = "gem";
+    };
+    version = "0.3.0";
+  };
+  stringio = {
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "1q92y9627yisykyscv0bdsrrgyaajc2qr56dwlzx7ysgigjv4z63";
+      type = "gem";
+    };
+    version = "3.2.0";
+  };
+  syslog = {
+    dependencies = ["logger"];
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "0wklh86rhpiff34ja0hda5pwdfywybjvb50hqhz90wpyhblqmhy4";
+      type = "gem";
+    };
+    version = "0.4.0";
+  };
+  thor = {
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "0wsy88vg2mazl039392hqrcwvs5nb9kq8jhhrrclir2px1gybag3";
+      type = "gem";
+    };
+    version = "1.5.0";
+  };
+  tsort = {
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "17q8h020dw73wjmql50lqw5ddsngg67jfw8ncjv476l5ys9sfl4n";
+      type = "gem";
+    };
+    version = "0.2.0";
+  };
+  voxpupuli-puppet-lint-plugins = {
+    dependencies = ["puppet-lint" "puppet-lint-absolute_classname-check" "puppet-lint-anchor-check" "puppet-lint-exec_idempotency-check" "puppet-lint-file_ensure-check" "puppet-lint-leading_zero-check" "puppet-lint-lookup_in_parameter-check" "puppet-lint-manifest_whitespace-check" "puppet-lint-optional_default-check" "puppet-lint-package_ensure-check" "puppet-lint-param-docs" "puppet-lint-param-types" "puppet-lint-params_empty_string-check" "puppet-lint-params_not_optional_with_undef-check" "puppet-lint-resource_reference_syntax" "puppet-lint-strict_indent-check" "puppet-lint-topscope-variable-check" "puppet-lint-trailing_comma-check" "puppet-lint-unquoted_string-check" "puppet-lint-variable_contains_upcase" "puppet-lint-version_comparison-check"];
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "1ggsdif6wm570iwdf06pp2wbx2pnca3n3w3c4kpjfgmxn33h7nb8";
+      type = "gem";
+    };
+    version = "7.0.0";
+  };
+  yard = {
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "0m98j1alkhw2hazk1gj45jks1z0fzlnvpn44qlfq2hm9bmxy67lv";
+      type = "gem";
+    };
+    version = "0.9.46";
+  };
+}
