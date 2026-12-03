@@ -34,7 +34,7 @@ stdenv.mkDerivation rec {
     owner = "herbstluftwm";
     repo = "herbstluftwm";
     rev = "master";
-    hash = "sha256-fdabQ3Xuy6Arox9xKeVNUa9eRtdjvY90L06+aoSddIc=";
+    hash = "sha256-eOK/gEDQZsqy8sD4fLZWfYFw/ovtSKi+TDgfPx6gZmM=";
   };
 
   outputs = [
