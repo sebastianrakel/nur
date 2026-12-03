@@ -7,13 +7,13 @@
 
 stdenvNoCC.mkDerivation {
   pname = "plymouth-framework-penguin-theme";
-  version = "0.1.0";
+  version = "0.1.2";
 
   src = fetchFromGitHub {
     owner = "sebastianrakel";
     repo = "framework-penguin";
-    rev = "ebe3f38af5d41e2d8cbaa9f6a3ca5c1dde76b807";
-    hash = "sha256-BxAQlSqFmMifcv++VVaP/4R10Z/i8ZIferGehbDr8b0=";
+    rev = "553dd1d1f98bd9a72aa82c922a65fc77ec641697";
+    hash = "sha256-imWgI/qPvbklP7hslixWLb2NOokmxmH85i6V+cqTtuY=";
   };
 
   dontBuild = true;
@@ -21,7 +21,7 @@ stdenvNoCC.mkDerivation {
   installPhase = ''
     runHook preInstall
     mkdir -p $out/share/plymouth/themes/framework-penguin
-    cp * $out/share/plymouth/themes/framework-penguin
+    cp -r * $out/share/plymouth/themes/framework-penguin
     substituteInPlace $out/share/plymouth/themes/framework-penguin/framework-penguin.plymouth \
       --replace-fail "/usr/" "$out/"
     runHook postInstall
